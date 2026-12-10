@@ -1,8 +1,8 @@
-laanp-CaveMaster_v1_w261_P.pak
+laanp-CaveMaster_v1_w262_P.pak
 ----------------------------------------------------------------------
 Mod Version: 1
 
-Compatible with Icarus Version: Rev. 3.0.39.161024 (Week: 261)
+Compatible with Icarus Version: Rev. 3.1.0.161482 (Week: 262)
 
 ## Description:
 Mod that provides cave location information and support routines, including map markers for caves and dealing with cave entrances and creatures. 

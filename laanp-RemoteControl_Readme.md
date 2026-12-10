@@ -1,8 +1,8 @@
-laanp-RemoteControl_v1_w261_P.pak
+laanp-RemoteControl_v1_w262_P.pak
 ----------------------------------------------------------------------
 Mod Version: 1
 
-Compatible with Icarus Version: Rev. 3.0.39.161024 (Week: 261)
+Compatible with Icarus Version: Rev. 3.1.0.161482 (Week: 262)
 
 ## Description:
 Utility to toggle (open/closed, Off/On) any device pointed to... lights, fireplaces, doors, curtains, window shutters, bench/equipment power, etc - Also allows remote inventory access (line-of-sight).

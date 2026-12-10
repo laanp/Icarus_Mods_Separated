@@ -1,8 +1,8 @@
-laanp-ExtraDeployables_v1_w261_P.pak
+laanp-ExtraDeployables_v1_w262_P.pak
 ----------------------------------------------------------------------
 Mod Version: 1
 
-Compatible with Icarus Version: Rev. 3.0.39.161024 (Week: 261)
+Compatible with Icarus Version: Rev. 3.1.0.161482 (Week: 262)
 
 ## Description:
 Adds a new bench which allows crafting and placement of additional in-game deployable assets to enhance base building. 

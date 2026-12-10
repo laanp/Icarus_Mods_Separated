@@ -1,8 +1,8 @@
-laanp-PetesSeedKit_v1_w261_P.pak
+laanp-PetesSeedKit_v1_w262_P.pak
 ----------------------------------------------------------------------
 Mod Version: 1
 
-Compatible with Icarus Version: Rev. 3.0.39.161024 (Week: 261)
+Compatible with Icarus Version: Rev. 3.1.0.161482 (Week: 262)
 
 ## Description:
 This mod alters the game Seed Pouch so it will have 30 slots.  It also adds a custom seed pouch in the Workshop, pre-filled with (5) each of all the seeds found in the game. 

@@ -1,8 +1,8 @@
-laanp-PumpBasin_v1_w261_P.pak
+laanp-PumpBasin_v1_w262_P.pak
 ----------------------------------------------------------------------
 Mod Version: 1
 
-Compatible with Icarus Version: Rev. 3.0.39.161024 (Week: 261)
+Compatible with Icarus Version: Rev. 3.1.0.161482 (Week: 262)
 
 ## Description:
 This mod provides a craftable water pump basin, to set your water pump in.

@@ -1,8 +1,8 @@
-laanp-NoKeas_v1_w261_P.pak
+laanp-NoKeas_v1_w262_P.pak
 ----------------------------------------------------------------------
 Mod Version: 1
 
-Compatible with Icarus Version: Rev. 3.0.39.161024 (Week: 261)
+Compatible with Icarus Version: Rev. 3.1.0.161482 (Week: 262)
 
 ## Description:
 Disables spawning of Keas (big parrot-like birds)
