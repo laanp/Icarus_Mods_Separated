@@ -1,8 +1,8 @@
-laanp-AdjustableTram_v1_w262_P.pak
+laanp-AdjustableTram_v1_w263_P.pak
 ----------------------------------------------------------------------
 Mod Version: 1
 
-Compatible with Icarus Version: Rev. 3.1.0.161482 (Week: 262)
+Compatible with Icarus Version: Rev. 3.1.1.161784 (Week: 263)
 
 ## Description:
 - Programmable Tram floorplate that once deployed, can be programmed to transport a player in any direction.  Can be used as an elevator or slider in any direction that you specify via menu.

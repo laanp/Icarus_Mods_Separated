@@ -1,8 +1,8 @@
-laanp-StacksAndKits_v1_w262_P.pak
+laanp-StacksAndKits_v1_w263_P.pak
 ----------------------------------------------------------------------
 Mod Version: 1
 
-Compatible with Icarus Version: Rev. 3.1.0.161482 (Week: 262)
+Compatible with Icarus Version: Rev. 3.1.1.161784 (Week: 263)
 
 ## Description:
 This mod is designed for Icarus players who want to keep the experience intact but like some of the other quality of life aspects of my other mods, specifically the some starter kits in Pete's Kits Workshop items.    

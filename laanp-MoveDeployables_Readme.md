@@ -1,14 +1,14 @@
-laanp-MoveDeployables_v1_w262_P.pak
+laanp-MoveDeployables_v1_w263_P.pak
 ----------------------------------------------------------------------
 Mod Version: 1
 
-Compatible with Icarus Version: Rev. 3.1.0.161482 (Week: 262)
+Compatible with Icarus Version: Rev. 3.1.1.161784 (Week: 263)
 
 ## Description:
 A mod that allows moving a deployable item in real-time.
 
 ## Mod Details:
-- This mod works in single player mode ONLY!! - Hosted multiplayer & dedicated server environments not supported!
+- This mod works in single player mode, as well as hosted multiplayer & dedicated server environments.
 - Introduces a new craftable item called "Petes Move Deployable Tool" which you can craft in the character inventory.
 - Place the item in your Quickbar and perform the following commands:
   - LMB click, activate move mode for pointed-to deployable (brings up ghost image)
