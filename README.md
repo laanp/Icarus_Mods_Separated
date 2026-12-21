@@ -57,15 +57,6 @@ Separated Mods:
 - Enter values or drag the slider positions to change the object's attributes, cancel button to undo.
 - Check out the "How-To-Use" video [Icarus Mod Highlight - laanp-BuildTools](https://youtu.be/e0Xnb7IsG0s?si=NP8GFtUWGfzRVDF4) for all the details.
 
-### laanp-CaveMaster_v1_w263_P.pak
-- Mod that provides cave location information and support routines, including map markers for caves and dealing with cave entrances and creatures. 
-- Works in single player mode, as well as hosted multiplayer & dedicated server environments.
-- Works on all maps including Open Worlds, Missions and Outposts (including all DLC)
-- Mod is accessible in the player crafting menu.
-- Place the mod in your quickbar and select it, then LMB to activate the "Pete's Cave Master" menu. 
-- Mod reveals many more caves that are not shown by other other cave reveal mods, including through-caves, hidden caves and cave entrances underwater! 
-- Mod stores accumulated cave location data, and is map specific.  The more cave location info you map out with this mod, the more info is stored, and available for any other prospect using the same map.  
-
 ### laanp-CircleBuilder_v1_w263_P.pak
 - Circle building mod that facilitates construction of up to 48 sided circular buildings.  
 - While pointing at any vertical beam, with a another deployed, right-mouse button to bring up "Pete's Circle Builder" Menu.
@@ -83,7 +74,7 @@ Separated Mods:
 - New build piece "Pete's Curved Stairs" & new deployable "Pete's Curved Railings" crafted at the character level
 - Hit 'R' for variations, when deploying.
 
-### laanp-DrillManager_v1_w263_P.pak
+### laanp-DrillManager_v2_w263_P.pak
 - Combines Beacon Teleporter and RemoteDrillAccess into one handheld unit that allow the player to teleport to any portable beacon on the map, as well as remotely communicate and control Deep Mining Drills that have been deployed on the map. 
 - This mod works in single mode, hosted multiplayer & dedicated server.
 - Introduces a new handheld device called "Pete's Drill & Beacon Remote" which when crafted in the character inventory, provides (1) remote & (20) Portable Beacons.
@@ -228,17 +219,6 @@ Separated Mods:
 - This mod will also provide (+2) auxiliary slots for any envirosuit on planet, (even if the suit specs don't have any!)
 - Adds +10% to physical Resistance stats, for each module added.
 - Simply remove the module from your envirosuit aux. slot, to deactivate the effect.
-
-### laanp-PetesBeaconTeleport_v1_w263_P.pak
-- Provides an interface to allow the player to teleport to any portable beacon that has been deployed on the map. 
-- This mod now works in single mode, hosted multiplayer & dedicated server.
-- Introduces a new handheld device called "Petes Beacon Teleporter Remote" which when crafted in the character inventory, provides (1) remote & (20) Portable Beacons.
-- Once the handheld tool is activated in the quickbar, use LMB and it will scan the map for existing portable beacons.
-- The interface will list all the currently deployed beacon names (with grid locations) in a button list, which you can click to teleport to that portable beacon location on the map. 
-- Will work with all existing portable beacon locations on the map.
-- Tips: 
-  - If you are falling through the mesh after teleport on some beacons, place a floor piece directly under the beacon, for solid landing.   
-  - laanp-DrillManager has this mod built into it... just RMB to bring it up!   
 
 ### laanp-PetesBeeKit_v1_w263_P.pak
 - Adds a complete kit to allow setup of a beekeeping station.

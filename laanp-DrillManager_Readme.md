@@ -1,4 +1,4 @@
-laanp-DrillManager_v1_w263_P.pak
+laanp-DrillManager_v2_w263_P.pak
 ----------------------------------------------------------------------
 Mod Version: 1
 
