@@ -1,8 +1,8 @@
-laanp-NoWaterWheelJunk_v1_w263_P.pak
+laanp-NoWaterWheelJunk_v1_w264_P.pak
 ----------------------------------------------------------------------
 Mod Version: 1
 
-Compatible with Icarus Version: Rev. 3.1.1.161784 (Week: 263)
+Compatible with Icarus Version: Rev. 3.1.2.161811 (Week: 264)
 
 ## Description:
 Water wheels no longer accumulate junk.

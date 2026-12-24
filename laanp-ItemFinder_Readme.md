@@ -1,8 +1,8 @@
-laanp-ItemFinder_v1_w263_P.pak
+laanp-ItemFinder_v1_w264_P.pak
 ----------------------------------------------------------------------
 Mod Version: 1
 
-Compatible with Icarus Version: Rev. 3.1.1.161784 (Week: 263)
+Compatible with Icarus Version: Rev. 3.1.2.161811 (Week: 264)
 
 ## Description:
 Mod that provides ability to search all storage/bench locations for specified items and add custom names to these locations.

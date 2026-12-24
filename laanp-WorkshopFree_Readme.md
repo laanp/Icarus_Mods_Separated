@@ -1,8 +1,8 @@
-laanp-WorkshopFree_v1_w263_P.pak
+laanp-WorkshopFree_v1_w264_P.pak
 ----------------------------------------------------------------------
 Mod Version: 1
 
-Compatible with Icarus Version: Rev. 3.1.1.161784 (Week: 263)
+Compatible with Icarus Version: Rev. 3.1.2.161811 (Week: 264)
 
 ## Description:
 All items in the Workshop are free to research & craft. Go crazy!
