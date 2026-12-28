@@ -95,6 +95,10 @@ Separated Mods:
 - Compatible with: Single Player & Hosted Multiplayer or Dedicated Server
 - Several items have deployable variants that are accessible using the `R` key.
 
+### laanp-Fences_v1_w264_P.pak
+- Provides ability for...
+- Check out the [Readme](https://github.com/laanp/Icarus_Mods_Separated/blob/main/laanp-Fences_Readme.md) for all the details.
+
 ### laanp-FreeBuild_v1_w264_P.pak
 - Everything is free to build at all benches.
 - Some things to watch:
