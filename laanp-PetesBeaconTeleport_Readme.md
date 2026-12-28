@@ -1,4 +1,4 @@
-laanp-PetesBeaconTeleport_v1_w264_P.pak
+laanp-PetesBeaconTeleport_v2_w264_P.pak
 ----------------------------------------------------------------------
 Mod Version: 1
 
