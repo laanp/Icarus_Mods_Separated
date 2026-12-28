@@ -1,6 +1,6 @@
 laanp-PetesBeaconTeleport_v2_w264_P.pak
 ----------------------------------------------------------------------
-Mod Version: 2
+Mod Version: 1
 
 Compatible with Icarus Version: Rev. 3.1.2.161811 (Week: 264)
 

@@ -1,6 +1,6 @@
-laanp-DrillManager_v1_w264_P.pak
+laanp-DrillManager_v2_w264_P.pak
 ----------------------------------------------------------------------
-Mod Version: 1
+Mod Version: 2
 
 Compatible with Icarus Version: Rev. 3.1.2.161811 (Week: 264)
 
