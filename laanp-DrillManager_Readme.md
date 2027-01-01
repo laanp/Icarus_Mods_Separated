@@ -1,8 +1,8 @@
-laanp-DrillManager_v2_w264_P.pak
+laanp-DrillManager_v1_w265_P.pak
 ----------------------------------------------------------------------
-Mod Version: 2
+Mod Version: 1
 
-Compatible with Icarus Version: Rev. 3.1.2.161811 (Week: 264)
+Compatible with Icarus Version: Rev. 3.1.3.161830 (Week: 265)
 
 ## Description:
 A unique handheld device that allows the player to remotely communicate and control deployed Resource Drills, teleport to their location, as well as teleport to any deployed portable beacon on the map. 

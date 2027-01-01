@@ -1,8 +1,8 @@
-laanp-MapTeleport_v1_w264_P.pak
+laanp-MapTeleport_v1_w265_P.pak
 ----------------------------------------------------------------------
 Mod Version: 1
 
-Compatible with Icarus Version: Rev. 3.1.2.161811 (Week: 264)
+Compatible with Icarus Version: Rev. 3.1.3.161830 (Week: 265)
 
 ## Description:
 Introduces a new map exploration system and handheld tool called Pete's Map Tool that allows teleportation to anywhere on the map through a point & click system. This is an evolving mod, so changes will be introduced over time. 
@@ -17,7 +17,7 @@ Introduces a new map exploration system and handheld tool called Pete's Map Tool
 - Can name & save unlimited player teleport locations, for quick teleport button click.
 - Teleport button list saved between game sessions.
 - This is a map exploration mod and therefore some things have been added to game & player stats:
-   - Out-of-Bounds system timer is disabled and will not kill the player (no notification, other than music change).
+   - Out-of-Bounds death & warning system is disabled in this mod.
    - Player fall damage has been disabled.
 - Spoiler Alert! - The map on Prometheus reveals all areas in the Null Sector, and allows teleport there also.   
 

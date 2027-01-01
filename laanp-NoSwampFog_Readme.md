@@ -1,8 +1,8 @@
-laanp-NoSwampFog_v1_w264_P.pak
+laanp-NoSwampFog_v1_w265_P.pak
 ----------------------------------------------------------------------
 Mod Version: 1
 
-Compatible with Icarus Version: Rev. 3.1.2.161811 (Week: 264)
+Compatible with Icarus Version: Rev. 3.1.3.161830 (Week: 265)
 
 ## Description:
 This mod will remove fog atmosphere in both the Promethius and Elysium maps.

@@ -1,8 +1,8 @@
-laanp-TeleFly_v1_w264_P.pak
+laanp-TeleFly_v1_w265_P.pak
 ----------------------------------------------------------------------
 Mod Version: 1
 
-Compatible with Icarus Version: Rev. 3.1.2.161811 (Week: 264)
+Compatible with Icarus Version: Rev. 3.1.3.161830 (Week: 265)
 
 ## Description:
 Provides ability for your player to fly around the map and teleport to pointed-to locations, within visible range. 
@@ -23,8 +23,10 @@ Provides ability for your player to fly around the map and teleport to pointed-t
   - Tap `R` key to teleport to cursor pointed to location, and move your player under the mesh and into fly mode.
 
 ## Mod Notes:
+- Out-of-Bounds death & warning system is disabled in this mod.
 - Directional flying controls with mouse pointer, only works in first-person camera view!
 - Sometimes strange player launch will happen after switching to camera view while flying, and exiting camera view!
+
 
 ## Installation Details
 

@@ -1,8 +1,8 @@
-laanp-PetMover_v1_w264_P.pak
+laanp-PetMover_v1_w265_P.pak
 ----------------------------------------------------------------------
 Mod Version: 1
 
-Compatible with Icarus Version: Rev. 3.1.2.161811 (Week: 264)
+Compatible with Icarus Version: Rev. 3.1.3.161830 (Week: 265)
 
 ## Description:
 Mod that allows you to teleport your pets.
@@ -13,6 +13,8 @@ Mod that allows you to teleport your pets.
 - Place the mod in your quickbar and select it, then LMB to activate the menu. 
     - Specify beacon location in dropdown, then select your pets from the list to move, and click "Send Pets To Beacon" - this will also set the moved pets to a "Wander" state.  
     - Can also select any number of your pets in the list and teleport them to your current location with the "Call Pets To You" button. 
+    - Send Pets To Station button allows players to send selected pets to the space station.
+    - Space Station button will open the pets currently saved at the space station, and allow you to select them and bring them back to the planet.
 - Solves the problem of pets being hung up on terrain when you need them back at the base.
 - Also allows sending Movement, Combat, Consumption and Health commands to any pets you specify.
 

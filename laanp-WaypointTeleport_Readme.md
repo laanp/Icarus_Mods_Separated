@@ -1,8 +1,8 @@
-laanp-WaypointTeleport_v1_w264_P.pak
+laanp-WaypointTeleport_v1_w265_P.pak
 ----------------------------------------------------------------------
 Mod Version: 1
 
-Compatible with Icarus Version: Rev. 3.1.2.161811 (Week: 264)
+Compatible with Icarus Version: Rev. 3.1.3.161830 (Week: 265)
 
 ## Description:
 Mod that allows player teleportation to your map waypoint marker.
@@ -14,7 +14,7 @@ Mod that allows player teleportation to your map waypoint marker.
   - LMB click, teleport to map waypoint marker.
 - If no waypoint marker set on the map, nothing will happen.
 - Fall damage has been disabled in this mod!
-- Out-of-Bounds death & warning system is disabled when the mod is activated.
+- Out-of-Bounds death & warning system is disabled in this mod.
 
 
 

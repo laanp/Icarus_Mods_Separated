@@ -1,8 +1,8 @@
-laanp-GreaterHunts_v1_w264_P.pak
+laanp-GreaterHunts_v1_w265_P.pak
 ----------------------------------------------------------------------
 Mod Version: 1
 
-Compatible with Icarus Version: Rev. 3.1.2.161811 (Week: 264)
+Compatible with Icarus Version: Rev. 3.1.3.161830 (Week: 265)
 
 ## Description:
 Allows all Great Hunts Campaigns to be completed, without having to select only certain Campaign paths.   

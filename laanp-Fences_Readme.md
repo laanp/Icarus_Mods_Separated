@@ -1,19 +1,21 @@
-laanp-Fences_v2_w264_P.pak
+laanp-Fences_v1_w265_P.pak
 ----------------------------------------------------------------------
-Mod Version: 2
+Mod Version: 1
 
-Compatible with Icarus Version: Rev. 3.1.2.161811 (Week: 264)
+Compatible with Icarus Version: Rev. 3.1.3.161830 (Week: 265)
 
 ## Description:
-Provides ability for...  
+Mod that allows unlimited fence construction that can be straight or curved.
 
 ## Mod Details:
 - This mod works in single player mode, as well as hosted multiplayer & dedicated server environments.
-- Introduces a new craftable item called "Petes Actionable" which you can craft in the character inventory.
-- When placed in your Quickbar and activated, a menu will open to allow:
-  - LMB click, 
-  - RMB click, 
-  - Press `R' key, 
+- Introduces a new craftable item called "Petes Fences" which you can craft in the character inventory.
+- When placed in your Quickbar and activated, LMB click to start building, follow the prompts at the lower right side of the screen for options.
+- Allows any combination of 16 walls with 15 different types of posts.
+- Wall sections can be straight or spline curved.
+- Walls are permanent on prospect, and remembered between sessions, while the mod is active.
+
+
 
 ## Installation Details
 

@@ -1,8 +1,8 @@
-laanp-PetesBeaconTeleport_v2_w264_P.pak
+laanp-PetesBeaconTeleport_v1_w265_P.pak
 ----------------------------------------------------------------------
 Mod Version: 1
 
-Compatible with Icarus Version: Rev. 3.1.2.161811 (Week: 264)
+Compatible with Icarus Version: Rev. 3.1.3.161830 (Week: 265)
 
 ## Description:
 Provides an interface to allow the player to teleport to any portable beacon that has been deployed on the map. 
